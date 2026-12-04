@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mmdkoni", "mmdkoni\mmdkoni.csproj", "{F5922D3F-7D90-4F0B-A94C-6ED73B3A84EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5922D3F-7D90-4F0B-A94C-6ED73B3A84EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5922D3F-7D90-4F0B-A94C-6ED73B3A84EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5922D3F-7D90-4F0B-A94C-6ED73B3A84EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5922D3F-7D90-4F0B-A94C-6ED73B3A84EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2D2CBABA-50F9-47C5-A9F5-A88DCE2B0FEE}
+	EndGlobalSection
+EndGlobal
